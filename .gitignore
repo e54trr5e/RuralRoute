@@ -1,0 +1,142 @@
+
+# ==========================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ==========================================
+# NODE.JS / EXPRESS BACKEND
+# ==========================================
+node_modules/
+**/node_modules/
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# REACT / VITE FRONTEND
+# ==========================================
+dist/
+build/
+.vite/
+.cache/
+
+# ==========================================
+# PYTHON / FLASK AI SERVICE
+# ==========================================
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+tf_env/
+python_env/
+virtualenv/
+**/venv/
+**/.venv/
+**/tf_env/
+
+# Python packaging
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================================
+# MACHINE LEARNING / AI MODELS
+# ==========================================
+*.pt
+*.pth
+*.h5
+*.keras
+*.onnx
+*.pkl
+*.joblib
+*.safetensors
+*.tflite
+*.pb
+
+# Model checkpoints and generated runs
+runs/
+wandb/
+mlruns/
+checkpoints/
+model_checkpoints/
+
+# ==========================================
+# DATASETS / GENERATED DATA
+# ==========================================
+datasets/
+dataset/
+data/raw/
+data/processed/
+uploads/
+temp/
+tmp/
+
+# ==========================================
+# LOGS
+# ==========================================
+*.log
+logs/
+npm-debug.log*
+
+# ==========================================
+# DATABASE / LOCAL STORAGE
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# IDE / EDITOR
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+*.swp
+*.swo
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# BUILD / TEMPORARY FILES
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.old
+.cache/
+coverage/
+
+# ==========================================
+# PYTHON DISTRIBUTIONS
+# ==========================================
+dist/
+build/
